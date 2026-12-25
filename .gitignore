@@ -1,0 +1,14 @@
+# Credenciais e chaves privadas
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+
+# Relatórios XML locais do SEToolkit
+*.xml
+
+# Arquivos temporários
+*.xcf
+.DS_Store
+Thumbs.db
